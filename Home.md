@@ -1,4 +1,4 @@
-## Welcome to the Multilanguage wiki!
+### Welcome to the Multilanguage wiki!
 
 This will teach you how to use the Multilanguage
 
@@ -30,3 +30,11 @@ function Mod:init()
     end
 end
 ```
+
+
+_... So, what does this all mean?_
+
+`Mod.onLanguageSet` will be called when the player selects a language, this is because it is the fallback in `Multilanguage:openMenu` (`Mod:postInit`)
+
+The languages are from the .json files, they are from **YOUR mod's** folder, not the library.
+You can also use tables on the Language class
